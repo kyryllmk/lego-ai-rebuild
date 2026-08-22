@@ -1,0 +1,1 @@
+"""Internal LEGO representation boundaries."""
