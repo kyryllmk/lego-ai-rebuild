@@ -1,0 +1,36 @@
+name: Feature
+description: Propose a small, testable improvement.
+title: "[Feature]: "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Goal
+      description: What problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-work
+    attributes:
+      label: Proposed Work
+      description: What should change?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: What must be true when this is done?
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Related issues, research, or decisions.
+  - type: textarea
+    id: learning-objective
+    attributes:
+      label: Learning Objective
+      description: What should the developer understand by completing this?
